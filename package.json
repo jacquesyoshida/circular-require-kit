@@ -1,6 +1,6 @@
 {
   "name": "circular-require-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Detects import cycles in a set of source files and reports the dependency chain for each one.",
   "type": "module",
   "main": "src/index.js",
